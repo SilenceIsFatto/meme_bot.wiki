@@ -23,3 +23,15 @@ Create a python file called `bot_token.py` in the `bot` folder and inside it add
 token = BOT_TOKEN 
 ```
 Replace token with the bot token, as string
+
+### Reddit App
+
+In `bot_token.py`, add a new array with the reddit client information.
+```
+reddit_client = [
+    "CLIENTID", # id
+    "CLIENTSECRET", # token
+    "REDIRECTURI", # redirect uri
+    "USERAGENT" # user agent
+]
+```
